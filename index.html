@@ -106,59 +106,34 @@
         </div>
     </section>
 
-    <section id="portfolio" class="portfolio">
-        <div class="portfolio-container">
-            <h2 class="section-title">My Projects</h2>
-            <p class="section-subtitle">Here are some works I’ve built recently</p>
+    <section class="portfolio-section" id="portfolio">
 
-            <div class="portfolio-grid">
-                <!-- Project 1 -->
-                <div class="portfolio-card">
-                    <div class="portfolio-image">
-                        <img src="assets/project/sentinel.png" alt="Project 1">
-                    </div>
-                    <h3 class="project-title">Sentinel – Game Catalog Website</h3>
-                    <p class="project-desc">A modern game catalog platform that showcases a variety of titles in one
-                        place, designed with a clean interface and smooth navigation similar to digital game stores.</p>
+        <div class="portfolio-bg" id="portfolioBg"></div>
 
-                    <div class="project-buttons">
-                        <a href="https://github.com/Vauzi-17/Sentinel" class="project-btn github"><i class="fa-brands fa-github"></i> GitHub</a>
-                        <a href="https://www.figma.com/design/JM3CkbJCkEbnPEx0J3KtXU/PROJECT?node-id=0-1&t=5hNFLOSlmeDaIYMK-1" class="project-btn figma"><i class="fa-brands fa-figma"></i> Figma</a>
-                    </div>
-                </div>
+        <div class="portfolio-fade-top"></div>
+        <div class="portfolio-fade-bottom"></div>
 
-                <!-- Project 2 -->
-                <div class="portfolio-card">
-                    <div class="portfolio-image">
-                        <img src="assets/project/kittendog.png" alt="Project 2">
-                    </div>
-                    <h3 class="project-title">TicTacToe – Two-Player Web Game with Leaderboard</h3>
-                    <p class="project-desc">A web-based TicTacToe game that supports two local players, complete with a
-                        simple leaderboard to track scores and add a competitive touch.</p>
-
-                    <div class="project-buttons">
-                        <a href="https://github.com/Vauzi-17/TicCatDog" class="project-btn github"><i class="fa-brands fa-github"></i> GitHub</a>
-                        <a href="#" class="project-btn figma"><i class="fa-brands fa-figma"></i> Figma</a>
-                    </div>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="portfolio-card">
-                    <div class="portfolio-image">
-                        <img src="assets/project/mycelengan.jpg" alt="Project 3">
-                    </div>
-                    <h3 class="project-title">MyCelengan – Savings Goal Android App</h3>
-                    <p class="project-desc">An Android app that helps users set and track savings goals. Built with a
-                        simple, user-friendly design for planning purchases and reaching financial targets.</p>
-
-                    <div class="project-buttons">
-                        <a href="https://github.com/Vauzi-17/MyCelengan" class="project-btn github"><i class="fa-brands fa-github"></i> GitHub</a>
-                        <a href="https://www.figma.com/design/dKO43ED8yjfMwPnLnGVuzm/Untitled?node-id=0-1&t=zFL45O5pderEM40i-1" class="project-btn figma"><i class="fa-brands fa-figma"></i> Figma</a>
-                    </div>
-                </div>
-            </div>
+        <div class="portfolio-header">
+            <span>PORTFOLIO</span>
+            <h2>PROJECTS</h2>
         </div>
+
+        <div class="portfolio-controls">
+            <button id="pfPrev">‹</button>
+            <button id="pfNext">›</button>
+        </div>
+
+        <div class="portfolio-slider-area" id="pfTouch">
+            <div class="portfolio-slider" id="pfSlider"></div>
+        </div>
+
+        <div class="portfolio-links" id="portfolioLinks">
+            <a id="githubBtn" target="_blank">GitHub</a>
+            <a id="figmaBtn" target="_blank">Figma</a>
+        </div>
+
     </section>
+
 
     <section id="contact" class="contact">
         <div class="contact-container">
@@ -168,15 +143,15 @@
 
             <form action="#" method="post" class="contact-form">
                 <div class="form-group">
-                    
+
                     <input type="name" id="name" name="name" required placeholder="Your name">
                 </div>
                 <div class="form-group">
-                    
+
                     <input type="email" id="email" name="email" required placeholder="Your email">
                 </div>
                 <div class="form-group">
-                    
+
                     <input type="text" id="message" name="message" required placeholder="Your message">
                 </div>
                 <button type="submit" class="btn btn-primary">Send Message</button>
@@ -208,7 +183,8 @@
                         class="footer-social-icon" title="LinkedIn">
                         <i class="fa-brands fa-linkedin"></i>
                     </a>
-                    <a href="https://www.facebook.com/profile.php?id=61555385019235" target="_blank" class="footer-social-icon" title="Facebook">
+                    <a href="https://www.facebook.com/profile.php?id=61555385019235" target="_blank"
+                        class="footer-social-icon" title="Facebook">
                         <i class="fa-brands fa-facebook"></i>
                     </a>
                     <a href="https://www.instagram.com/vauzitzy/" target="_blank" class="footer-social-icon"

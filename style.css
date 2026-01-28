@@ -462,114 +462,6 @@ body {
     }
 }
 
-/* Portfolio Section */
-.portfolio {
-    padding: 5rem 2rem;
-    background: linear-gradient(135deg, #ffffff 0%, #f5f5f5 100%);
-}
-
-.portfolio-container {
-    max-width: 1200px;
-    margin: 0 auto;
-}
-
-.portfolio-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 2.5rem;
-    margin-top: 3rem;
-}
-
-.portfolio-card {
-    background: #fff;
-    border-radius: 18px;
-    padding: 1.5rem;
-    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
-    transition: all 0.35s ease;
-    cursor: pointer;
-    border: 2px solid transparent;
-}
-
-.portfolio-card:hover {
-    transform: translateY(-10px);
-    border-color: #4CAF50;
-    box-shadow: 0 18px 50px rgba(76, 175, 80, 0.25);
-}
-
-.portfolio-image img {
-    width: 100%;
-    height: 220px;
-    border-radius: 12px;
-    object-fit: cover;
-    margin-bottom: 1rem;
-}
-
-.project-title {
-    font-size: 1.3rem;
-    color: black;
-    margin-bottom: 0.5rem;
-    font-weight: 600;
-}
-
-.project-desc {
-    font-size: 0.95rem;
-    color: #666;
-    line-height: 1.6;
-}
-
-/* Responsive */
-@media (max-width: 900px) {
-    .portfolio-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 600px) {
-    .portfolio-grid {
-        grid-template-columns: 1fr;
-    }
-}
-
-.project-buttons {
-    display: flex;
-    gap: 1rem;
-    margin-top: 1.3rem;
-}
-
-.project-btn {
-    padding: 0.6rem 1.2rem;
-    font-size: 0.9rem;
-    border-radius: 8px;
-    font-weight: 600;
-    text-decoration: none;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    transition: all 0.3s ease;
-}
-
-/* GitHub button */
-.project-btn.github {
-    color: white;
-    background: #333;
-}
-
-.project-btn.github:hover {
-    background: #000;
-    transform: translateY(-3px);
-}
-
-/* Figma button */
-.project-btn.figma {
-    color: #fff;
-    background: #4CAF50;
-}
-
-.project-btn.figma:hover {
-    background: #45a049;
-    transform: translateY(-3px);
-}
-
 .contact {
     padding: 5rem 2rem;
     background: linear-gradient(135deg, #f5f5f5 0%, #ffffff 100%);
@@ -877,4 +769,225 @@ form-grup {
         padding: 0.6rem 1.5rem;
         font-size: 0.9rem;
     }
+}
+
+/* ================= PORTFOLIO SECTION ================= */
+.portfolio-section{
+  position:relative;
+  height:520px;
+  margin:120px auto;
+  max-width:1400px;
+  border-radius:24px;
+  overflow:hidden;
+  background:#000;
+  color:#fff;
+  border: 4px solid #4CAF50;
+}
+
+/* BACKGROUND */
+.portfolio-bg{
+  position:absolute;
+  inset:0;
+  background-size:cover;
+  background-position:center;
+  transition:.6s ease;
+  transform:scale(1.08);
+  z-index:0;
+}
+.portfolio-bg::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(
+    to right,
+    rgba(0,0,0,.85),
+    rgba(0,0,0,.45),
+    rgba(0,0,0,.25)
+  );
+}
+
+/* HEADER */
+.portfolio-header{
+  position:absolute;
+  top:40px;
+  left:40px;
+  z-index:2;
+}
+.portfolio-header span{
+  font-size:13px;
+  opacity:.6;
+}
+.portfolio-header h2{
+  font-size:40px;
+  letter-spacing:2px;
+  margin-top:6px;
+}
+
+/* SLIDER */
+.portfolio-slider-area{
+  position:absolute;
+  right:0;
+  bottom:50px;
+  width:70%;
+  overflow:hidden;
+  z-index:2;
+  touch-action:pan-y;
+}
+.portfolio-slider{
+  display:flex;
+  gap:24px;
+  padding-left:200px;
+  transition:transform .5s cubic-bezier(.4,0,.2,1);
+}
+.portfolio-card{
+  width:260px;
+  height:150px;
+  border-radius:14px;
+  overflow:hidden;
+  flex-shrink:0;
+  cursor:pointer;
+  opacity:.5;
+  transform:scale(.9);
+  transition:.3s;
+  position:relative;
+}
+.portfolio-card.active{
+  opacity:1;
+  transform:scale(1.05);
+}
+.portfolio-card img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.portfolio-card::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(to top,rgba(0,0,0,.6),transparent);
+}
+.portfolio-card span{
+  position:absolute;
+  bottom:10px;
+  left:12px;
+  font-size:14px;
+}
+
+/* CONTROLS */
+.portfolio-controls{
+  position:absolute;
+  right:50px;
+  bottom:220px;
+  display:flex;
+  gap:14px;
+  z-index:2;
+}
+.portfolio-controls button{
+  width:46px;
+  height:46px;
+  border-radius:50%;
+  border:1px solid rgba(255,255,255,.3);
+  background:rgba(0,0,0,.4);
+  color:#fff;
+  font-size:22px;
+  cursor:pointer;
+}
+.portfolio-controls button:hover{
+  background:rgba(255,255,255,.15);
+  border-color:#fff;
+}
+
+.portfolio-links{
+  position:absolute;
+  left:40px;
+  bottom:50px;
+  display:flex;
+  gap:16px;
+  z-index:2;
+}
+
+.portfolio-links a{
+  padding:12px 20px;
+  border-radius:30px;
+  border:1px solid rgba(255,255,255,.3);
+  background:rgba(0,0,0,.45);
+  color:#fff;
+  text-decoration:none;
+  font-size:14px;
+  backdrop-filter:blur(6px);
+  transition:.3s;
+}
+
+.portfolio-links a:hover{
+  background:rgba(255,255,255,.15);
+  border-color:#fff;
+}
+
+/* ================= MOBILE FIX ================= */
+@media (max-width: 768px){
+
+  .portfolio-section{
+    height: 520px;
+    margin: 60px 16px;
+    border-radius: 18px;
+  }
+
+  /* HEADER */
+  .portfolio-header{
+    top: 24px;
+    left: 24px;
+  }
+
+  .portfolio-header h2{
+    font-size: 28px;
+    letter-spacing: 1px;
+  }
+
+  /* LINKS (GitHub / Figma) */
+  .portfolio-links{
+    left: 24px;
+    bottom: auto;
+    top: 90px;
+    gap: 12px;
+  }
+
+  .portfolio-links a{
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+
+  /* CONTROLS (panah) */
+  .portfolio-controls{
+    right: 24px;
+    bottom: auto;
+    top: 90px;
+    gap: 10px;
+  }
+
+  .portfolio-controls button{
+    width: 38px;
+    height: 38px;
+    font-size: 18px;
+  }
+
+  /* SLIDER */
+  .portfolio-slider-area{
+    width: 100%;
+    right: 0;
+    bottom: 24px;
+  }
+
+  .portfolio-slider{
+    padding-left: 24px;
+    gap: 16px;
+  }
+
+  .portfolio-card{
+    width: 220px;
+    height: 130px;
+  }
+
+  .portfolio-card span{
+    font-size: 13px;
+  }
 }
